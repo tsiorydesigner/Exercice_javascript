@@ -1,0 +1,15 @@
+Algorithme
+
+
+DEBUT
+
+  Afficher "Entrer un nombre entre 0 et 10 : "
+  Lire nombre
+
+  SI nombre >= 0 ET nombre <= 10 ALORS
+        Afficher "Félicitations, votre nombre est correct !"
+  SINON
+        Afficher "Numéro incorrect, le nombre doit être entre 0 et 10."
+  FIN SI
+
+FIN
